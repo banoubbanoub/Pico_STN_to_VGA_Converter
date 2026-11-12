@@ -132,3 +132,7 @@ This project explores the intersection of retrocomputing, digital electronics, a
 By combining the Samsung SPS-1000 display interface with the Raspberry Pi Pico's PIO and DMA capabilities, it demonstrates a practical way to reconstruct a live legacy display using modern microcontroller hardware.
 
 **Old hardware. Modern microcontrollers. Real-time display reconstruction.**
+License
+This project is provided as free software for experimentation, education, modification, and personal projects.
+
+You are welcome to study the source code, modify it, and adapt the video engine to your own STM32 projects.
