@@ -1,3 +1,4 @@
+Capture and reconstruct vintage STN LCD display signals using Raspberry Pi Pico (RP2040), PIO, and DMA, with real-time monochrome VGA output.
 # Samsung SPS-1000 LCD Capture Using Raspberry Pi Pico (RP2040)
 
 ## Project Overview
